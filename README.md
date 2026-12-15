@@ -81,6 +81,17 @@ Actively building software projects across cloud systems, backend engineering, a
 </p>
 
 ---
+## Open Source Contributions
+
+### [Actual AI — Actual CLI](https://github.com/actual-software/actual-cli)
+
+Contributing to a Rust-based AI developer tool that enforces architectural decisions and improves the reliability of AI coding agents.
+
+**Technologies:** Rust · AI Agent Infrastructure · CLI Development · Regression Testing · Architectural Governance
+
+[View all my Actual CLI pull requests](https://github.com/actual-software/actual-cli/pulls?q=is%3Apr+author%3ATj-Github30)
+
+--
 
 ## 📌 Featured Projects
 
